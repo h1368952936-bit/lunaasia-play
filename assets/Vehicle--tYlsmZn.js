@@ -1,0 +1,1 @@
+import{w as r,g as w}from"./index-CQ6CoDBR.js";function p(e,l,c,f,u,g,h){for(let i=c;i<=f;i+=.45)for(let o=0;o<16;o++){const a=h+o*Math.PI/8,t=e.x+Math.sin(a)*i,n=e.z+Math.cos(a)*i;if(t*t+n*n>r.wallLimit*r.wallLimit||g(t,n))continue;const s=w(t,n);if(!(s<u||s>e.y+2.8))return l.set(t,s,n),!0}return!1}export{p as f};
